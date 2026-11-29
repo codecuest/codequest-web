@@ -1,5 +1,5 @@
 {
-  "total": 9,
+  "total": 11,
   "assets": {
     "v0.3.0/codequest-0.3.0.apk": {
       "tag": "v0.3.0",
@@ -23,7 +23,7 @@
       "tag": "v0.3.2",
       "name": "codequest-v0.3.2.apk",
       "base": 0,
-      "last": 0
+      "last": 2
     }
   }
 }
