@@ -40,8 +40,8 @@
     "v0.3.3/app-debug.apk": {
       "tag": "v0.3.3",
       "name": "app-debug.apk",
-      "base": 0,
-      "last": 2
+      "base": 2,
+      "last": 0
     },
     "v0.3.3/CodeQuest-v0.3.3.apk": {
       "tag": "v0.3.3",
