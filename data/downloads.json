@@ -30,6 +30,12 @@
       "name": "app-debug.apk",
       "base": 0,
       "last": 0
+    },
+    "v0.3.3/codequest-v0.3.3.apk": {
+      "tag": "v0.3.3",
+      "name": "codequest-v0.3.3.apk",
+      "base": 0,
+      "last": 0
     }
   }
 }
